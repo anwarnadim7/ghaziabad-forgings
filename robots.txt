@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ghaziabad-forgings.zpage.in/sitemap.xml
